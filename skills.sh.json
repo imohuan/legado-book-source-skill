@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "小说 / 阅读",
+      "description": "把网站做成阅读 App 书源，并在手机调试服务里实测通过。",
+      "skills": ["legado-book-source"]
+    }
+  ]
+}
+

@@ -1,0 +1,6 @@
+interface:
+  display_name: "阅读书源制作"
+  short_description: "识别小说站结构、写 Legado 书源规则，并操控手机本地调试服务实测通过后交付"
+  default_prompt: "Use $legado-book-source to build a Legado book source for this site, verify it in the phone debug UI, and save the JSON locally."
+
+
