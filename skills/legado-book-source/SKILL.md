@@ -253,6 +253,8 @@ const log = await tabLocal.playwright.evaluate(() => document.getElementById("de
 
 ## 参考过的东西
 
+技能仓库：`https://github.com/imohuan/legado-book-source-skill`（安装：`npx skills add imohuan/legado-book-source-skill --skill legado-book-source`）。更新这个技能时，本地和仓库两处都要改。
+
 - 语雀《破冰的源教程》：规则写法的来源，讲了 `{{key}}`、`{{page}}`、`@css:`、`tag.a@text`、`##正则` 这些基本写法。
 - GitHub `Narylr350/book-source-creator-skill`：思路很好（先观察再写规则、失败要定位根因），但它的 Kotlin 校验器要装 JDK，本机没有。它的 `official-rule-pack.json` 里有一条「禁用 `:has()` `:eq()` `:contains()`」的说法，**在手机实测是错的**，这几个都能用。照抄这条会把本来能用的选择器全废掉。
 - 手机 Legado Web 调试页：最终判定只看它。别的工具说通过都不算。
